@@ -1,1 +1,0 @@
-Brainstorming some ideas for how we can represent the objects and constraints within our system 
